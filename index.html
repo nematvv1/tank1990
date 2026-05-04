@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tank 1990 (Battle City) - Classic NES tank battle game rebuilt with modern HTML5 Canvas">
+    <title>Tank 1990 — Battle City</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ============================================= -->
+    <!--  START SCREEN — Browser autoplay siyosatini   -->
+    <!--  chetlab o'tish uchun foydalanuvchi bosishi    -->
+    <!--  kerak bo'lgan ekran                          -->
+    <!-- ============================================= -->
+    <div id="start-screen">
+        <div class="start-content">
+            <div class="title-art">
+                <div class="tank-icon left"></div>
+                <h1>TANK <span class="year">1990</span></h1>
+                <div class="tank-icon right"></div>
+            </div>
+            <p class="subtitle">BATTLE CITY</p>
+            <button id="start-button">
+                <span class="btn-text">▶ START GAME</span>
+                <span class="btn-glow"></span>
+            </button>
+            <div class="controls-info">
+                <p><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> — Harakat</p>
+                <p><kbd>SPACE</kbd> — O'q uzish</p>
+                <p><kbd>P</kbd> — Pauza</p>
+            </div>
+            <p class="footer-note">© 2026 Tank 1990 — HTML5 Remake</p>
+        </div>
+    </div>
+
+    <!-- ============================================= -->
+    <!--  GAME SCREEN — Canvas va UI elementlari       -->
+    <!-- ============================================= -->
+    <div id="game-screen" class="hidden">
+        <!-- Yuqori panel: Daraja va Hayotlar -->
+        <div id="hud-top">
+            <div class="hud-item" id="hud-stage">
+                <span class="hud-label">STAGE</span>
+                <span class="hud-value" id="stage-number">1</span>
+            </div>
+            <div class="hud-item" id="hud-score">
+                <span class="hud-label">SCORE</span>
+                <span class="hud-value" id="score-value">0</span>
+            </div>
+            <div class="hud-item" id="hud-lives">
+                <span class="hud-label">LIVES</span>
+                <span class="hud-value" id="lives-value">3</span>
+            </div>
+            <div class="hud-item" id="hud-enemies">
+                <span class="hud-label">ENEMIES</span>
+                <span class="hud-value" id="enemies-value">0</span>
+            </div>
+        </div>
+
+        <!-- Asosiy Canvas -->
+        <canvas id="game-canvas"></canvas>
+
+        <!-- Pauza ekrani -->
+        <div id="pause-overlay" class="hidden">
+            <div class="pause-content">
+                <h2>⏸ PAUSED</h2>
+                <p>Press <kbd>P</kbd> to resume</p>
+            </div>
+        </div>
+
+        <!-- Game Over ekrani -->
+        <div id="gameover-overlay" class="hidden">
+            <div class="gameover-content">
+                <h2>GAME OVER</h2>
+                <p class="final-score">Score: <span id="final-score">0</span></p>
+                <button id="restart-button">↻ PLAY AGAIN</button>
+            </div>
+        </div>
+
+        <!-- Stage Complete ekrani -->
+        <div id="stage-complete-overlay" class="hidden">
+            <div class="stage-complete-content">
+                <h2>STAGE CLEAR!</h2>
+                <p class="stage-score">Score: <span id="stage-score">0</span></p>
+                <button id="next-stage-button">NEXT STAGE ▶</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================= -->
+    <!--  JAVASCRIPT MODULLARI — tartib bilan yuklash  -->
+    <!-- ============================================= -->
+    <script src="js/assets.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/bullet.js"></script>
+    <script src="js/tank.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

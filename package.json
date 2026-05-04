@@ -1,0 +1,43 @@
+{
+  "name": "tank-1990",
+  "version": "1.0.0",
+  "description": "Tank 1990 — Battle City HTML5 Remake",
+  "main": "electron.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.tank1990.game",
+    "productName": "Tank 1990",
+    "icon": "assets/icon",
+    "files": [
+      "index.html",
+      "style.css",
+      "js/**/*",
+      "assets/**/*",
+      "electron.js"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "assets/icon.icns"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "assets/icon.png"
+    }
+  },
+  "keywords": ["game", "tank", "battle-city", "html5", "electron"],
+  "author": "Siz",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.0.0"
+  }
+}

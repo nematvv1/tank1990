@@ -1,0 +1,37 @@
+# Tank 1990 — Battle City (HTML5 Remake)
+
+## Dependencies
+node_modules/
+package-lock.json
+
+## IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+## OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Build output (agar build tizimi qo'shilsa)
+dist/
+build/
+*.min.js
+*.min.css
+
+## Logs
+*.log
+npm-debug.log*
+
+## Assets — katta faylllar
+# Agar rasmlar va audio fayllar qo'shilsa,
+# katta hajmli fayllarni gitignore qilish mumkin:
+# assets/audio/*.wav
+# assets/sprites/*.psd
+
+## Environment / Config
+.env
+.env.local
